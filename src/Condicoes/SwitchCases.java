@@ -34,7 +34,7 @@ public class SwitchCases {
                 System.out.println("O usuario escolheu o Sakura Haruno");
                 break;
             default:
-                System.out.println("Você não digitou uma resposta válida, tente novamnte.");
+                System.out.println("Você não digitou uma resposta válida, tente novamnte.   ");
         }
     }
 }
